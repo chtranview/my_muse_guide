@@ -1,4 +1,6 @@
-# Muse 實戰操作手冊 / Muse Field Guide
+[English](./README.md) | 繁體中文
+
+# Muse 實戰操作手冊
 
 《Muse 實戰操作手冊：工程師的雲端 Agent 開發實務——從虛擬機、Skills 到產品交付》
 作者：楊健宇
