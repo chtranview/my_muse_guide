@@ -18,7 +18,7 @@
 ## 讀者下載包
 
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md)：建立「背景工作監控 Dashboard」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Dashboard（fullstack 動態頁面、真掃描、額度顯示、排程與事件偵測分區、冷卻與停止條件）。
-- [`docs/muse_drive.md`](docs/muse_drive.md)：建立「Muse Drive」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Muse Drive 檔案管理員（瀏覽 VM 整個目錄含系統檔與隱藏檔、上傳、下載、刪除、更名、移動、點選編輯儲存、命令列 agent 橋接、清單快取）。
+- [`docs/muse_drive.md`](docs/muse_drive.md)：建立「Muse Drive」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Muse Drive 檔案管理員（瀏覽 VM 整個目錄含系統檔與隱藏檔、上傳、下載、刪除、更名、移動、點選編輯儲存、家目錄磁碟空間顯示、遞迴搜尋、可還原搜尋結果的上一頁/下一頁歷史、命令列 agent 橋接、清單快取）。
 
 ## 說明
 

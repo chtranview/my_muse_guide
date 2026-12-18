@@ -18,7 +18,7 @@ A senior engineer's field guide to Muse, the cloud agent, written for engineers 
 ## Reader Download Pack
 
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md): the complete prompt for building the "Background Work Monitoring Dashboard" Space. Copy the whole prompt to your Muse to replicate the exact Dashboard (fullstack dynamic page, real scans, quota display, cron vs. hook sections, cooldown and stop conditions).
-- [`docs/muse_drive.md`](docs/muse_drive.md): the complete prompt for building the "Muse Drive" Space, a VM file manager. Copy the whole prompt to your Muse to replicate the exact Muse Drive (browse the entire VM directory tree including system and hidden files, upload, download, delete, rename, move, click-to-edit-and-save, command-line agent bridge, and cached listings).
+- [`docs/muse_drive.md`](docs/muse_drive.md): the complete prompt for building the "Muse Drive" Space, a VM file manager. Copy the whole prompt to your Muse to replicate the exact Muse Drive (browse the entire VM directory tree including system and hidden files, upload, download, delete, rename, move, click-to-edit-and-save, home-disk space display, recursive search, back/forward history that restores search results, command-line agent bridge, and cached listings).
 
 ## Disclaimer
 
