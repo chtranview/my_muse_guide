@@ -1,4 +1,4 @@
-[English](./README.md) | 繁體中文
+[繁體中文](./README_zhtw.md) | English
 
 # Muse User Guide (English)
 
