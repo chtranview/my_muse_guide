@@ -3,7 +3,7 @@
 # Muse User Guide (English)
 
 **Muse User Guide: Cloud Agent Development Practice for Engineers — From Virtual Machines and Skills to Product Delivery**
-Author: Yang Chien-Yu (楊健宇)
+Author: Yang Chien-Yu
 
 A senior engineer's field guide to Muse, the cloud agent, written for engineers and product developers. From installation and hands-on testing on the cloud virtual machine, to setting goals and shipping a deliverable MVP project or app — with a pre-delivery security check to ensure no passwords, keys, or sensitive data leak.
 
