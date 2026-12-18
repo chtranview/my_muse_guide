@@ -1,27 +1,4 @@
-# Muse 實戰操作手冊 / Muse User Guide
 
-《Muse 實戰操作手冊：工程師的雲端 Agent 開發實務——從虛擬機、Skills 到產品交付》
-作者：楊健宇
-
-以資深工程師視角，寫給工程師與產品開發者的 Muse 雲端 Agent 開發實務手冊。從安裝、使用雲端虛擬機實測，到設定目標、完成可交付的 MVP 專案或應用，並在交付前做安全性檢查，確認沒有密碼、金鑰或機敏資料外洩。
-
-> 聊天機器人回答問題，Agent 完成工作；VM 讓工作能保存，Skill 讓工作能重複，Connector 讓工作能延伸，Space 讓想法變成產品。
-
-## 內容
-
-- 前言與 13 章：認識 Muse、虛擬機操作、Agent 任務規格、建立應用、記憶與知識、Skills、Connectors 與 API、瀏覽器 Agent、文件與資料、排程與背景工作、多 Agent 協作、安全治理、從點子到產品
-- 附錄：提示詞範本庫、終端機命令速查、術語表、索引、FAQ、讀者下載包
-- 練習解答／檢查點
-
-## 讀者下載包
-
-- [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md)：建立「背景工作監控 Dashboard」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Dashboard（fullstack 動態頁面、真掃描、額度顯示、排程與事件偵測分區、冷卻與停止條件）。
-
-## 說明
-
-本書為非官方著作，與 Meta 無隸屬或背書關係。Muse 為 Meta 的產品，書中提及僅供識別與教學用途。
-
----
 
 # Muse User Guide (English)
 
