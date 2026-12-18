@@ -1,5 +1,3 @@
-[English](./README.md) | 繁體中文
-
 # Muse 實戰操作手冊
 
 《Muse 實戰操作手冊：工程師的雲端 Agent 開發實務——從虛擬機、Skills 到產品交付》
@@ -24,6 +22,4 @@
 
 本書為非官方著作，與 Meta 無隸屬或背書關係。Muse 為 Meta 的產品，書中提及僅供識別與教學用途。
 
----
-
-作者信箱：[cht.ranview@gmail.com](mailto:cht.ranview@gmail.com)
+作者信箱：cht.ranview@gmail.com
