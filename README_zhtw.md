@@ -23,3 +23,7 @@
 ## 說明
 
 本書為非官方著作，與 Meta 無隸屬或背書關係。Muse 為 Meta 的產品，書中提及僅供識別與教學用途。
+
+---
+
+作者信箱：[cht.ranview@gmail.com](mailto:cht.ranview@gmail.com)

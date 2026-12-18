@@ -23,3 +23,7 @@ A senior engineer's field guide to Muse, the cloud agent, written for engineers 
 ## Disclaimer
 
 This is an unofficial work, not affiliated with or endorsed by Meta. Muse is a product of Meta; references are for identification and educational purposes only.
+
+---
+
+Author email: [cht.ranview@gmail.com](mailto:cht.ranview@gmail.com)
