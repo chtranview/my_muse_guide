@@ -17,7 +17,7 @@ A senior engineer's user guide to Muse, the cloud agent, written for engineers a
 
 ## Free Trial
 
-- [Muse User Guide — Free Trial](https://muse.ai/s/muse-shi-zhan-cao-zuo-shou-ce-9a0ddb30-xcxo7f0xodxm8z2/omwqjM4EQ9mTlIg9HINKV5dIqdnER_ZghF2bp3fYc48): read the preface, chapters 1–5, the appendix, and the chapter 1–5 exercise answers for free; chapters 6–13 are available in the Kobo ebook.
+- [Muse User Guide — Free Trial](https://chtranview.github.io/my_muse_guide/trial/): read the preface, chapters 1–5, the appendix, and the chapter 1–5 exercise answers for free; chapters 6–13 are available in the Kobo ebook.
 
 ## Reader Download Pack
 

@@ -17,7 +17,7 @@
 
 ## 試讀版
 
-- [《Muse 實戰操作手冊》試讀版](https://muse.ai/s/muse-shi-zhan-cao-zuo-shou-ce-9a0ddb30-xcxo7f0xodxm8z2/omwqjM4EQ9mTlIg9HINKV5dIqdnER_ZghF2bp3fYc48)：前言＋第 1–5 章＋附錄＋前 5 章練習解答免費閱讀，第 6–13 章請至 Kobo 購買電子書。
+- [《Muse 實戰操作手冊》試讀版](https://chtranview.github.io/my_muse_guide/trial/)：前言＋第 1–5 章＋附錄＋前 5 章練習解答免費閱讀，第 6–13 章請至 Kobo 購買電子書。
 
 ## 讀者下載包
 
