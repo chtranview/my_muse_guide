@@ -15,6 +15,10 @@ A senior engineer's user guide to Muse, the cloud agent, written for engineers a
 - Appendix: prompt template library, terminal command cheat sheet, glossary, index, FAQ, and the reader download pack
 - Exercise answers and checkpoints
 
+## Free Trial
+
+- [Muse User Guide — Free Trial](https://muse.ai/s/muse-shi-zhan-cao-zuo-shou-ce-9a0ddb30-xcxo7f0xodxm8z2/omwqjM4EQ9mTlIg9HINKV5dIqdnER_ZghF2bp3fYc48): read the preface, chapters 1–5, the appendix, and the chapter 1–5 exercise answers for free; chapters 6–13 are available in the Kobo ebook.
+
 ## Reader Download Pack
 
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md): the complete prompt for building the "Background Work Monitoring Dashboard" Space. Copy the whole prompt to your Muse to replicate the exact Dashboard (fullstack dynamic page, real scans, quota display, cron vs. hook sections, cooldown and stop conditions).

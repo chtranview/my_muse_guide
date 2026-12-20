@@ -15,6 +15,10 @@
 - 附錄：提示詞範本庫、終端機命令速查、術語表、索引、FAQ、讀者下載包
 - 練習解答／檢查點
 
+## 試讀版
+
+- [《Muse 實戰操作手冊》試讀版](https://muse.ai/s/muse-shi-zhan-cao-zuo-shou-ce-9a0ddb30-xcxo7f0xodxm8z2/omwqjM4EQ9mTlIg9HINKV5dIqdnER_ZghF2bp3fYc48)：前言＋第 1–5 章＋附錄＋前 5 章練習解答免費閱讀，第 6–13 章請至 Kobo 購買電子書。
+
 ## 讀者下載包
 
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md)：建立「背景工作監控 Dashboard」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Dashboard（fullstack 動態頁面、真掃描、額度顯示、排程與事件偵測分區、冷卻與停止條件）。
