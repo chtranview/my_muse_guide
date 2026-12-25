@@ -15,6 +15,10 @@ A senior engineer's user guide to Muse, the cloud agent, written for engineers a
 - Appendix: prompt template library, terminal command cheat sheet, glossary, index, FAQ, and the reader download pack
 - Exercise answers and checkpoints
 
+## Buy the Ebook
+
+- [Muse User Guide on Kobo](https://www.kobo.com/tw/zh/ebook/muse-120): all 13 chapters plus the appendix, NT$199.
+
 ## Free Trial
 
 - [Muse User Guide — Free Trial](https://chtranview.github.io/my_muse_guide/trial/): read the preface, chapters 1–5, the appendix, and the chapter 1–5 exercise answers for free; chapters 6–13 are available in the Kobo ebook.
