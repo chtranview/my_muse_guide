@@ -28,6 +28,8 @@ A senior engineer's user guide to Muse, the cloud agent, written for engineers a
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md): the complete prompt for building the "Background Work Monitoring Dashboard" Space. Copy the whole prompt to your Muse to replicate the exact Dashboard (fullstack dynamic page, real scans, quota display, cron vs. hook sections, cooldown and stop conditions).
 - [`docs/muse_drive.md`](docs/muse_drive.md): the complete prompt for building the "Muse Drive" Space. Copy the whole prompt to your Muse to replicate the exact Muse Drive file manager (browse the entire VM directory including system and hidden files, upload, download, delete, rename, move, click-to-edit and save, home directory disk usage display, recursive search, back/forward history that restores search results, command-line agent bridge, list caching).
 
+- [`docs/line_muse_ai_friend.md`](docs/line_muse_ai_friend.md): the complete prompt for building your own "Muse AI Friend on LINE" — a private LINE official account that only replies to you (Cloudflare Worker webhook with signature verification, allowlist, D1 queue, hook-triggered Muse replies via Push). Copy the whole prompt to your Muse to replicate it.
+
 ## Disclaimer
 
 This is an unofficial work, not affiliated with or endorsed by Meta. Muse is a product of Meta; references are for identification and educational purposes only.

@@ -28,6 +28,8 @@
 - [`docs/background_space_scan_dashboard.md`](docs/background_space_scan_dashboard.md)：建立「背景工作監控 Dashboard」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Dashboard（fullstack 動態頁面、真掃描、額度顯示、排程與事件偵測分區、冷卻與停止條件）。
 - [`docs/muse_drive.md`](docs/muse_drive.md)：建立「Muse Drive」Space 的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的 Muse Drive 檔案管理員（瀏覽 VM 整個目錄含系統檔與隱藏檔、上傳、下載、刪除、更名、移動、點選編輯儲存、家目錄磁碟空間顯示、遞迴搜尋、可還原搜尋結果的上一頁/下一頁歷史、命令列 agent 橋接、清單快取）。
 
+- [`docs/line_muse_ai_friend.md`](docs/line_muse_ai_friend.md)：建立「在 LINE 加 Muse AI 好友」的完整提示詞，整段複製貼給你的 Muse，即可複製一模一樣的私人 LINE 官方帳號好友（只回覆你本人、Cloudflare Worker webhook 驗簽章、allowlist、D1 佇列、hook 喚醒 Muse 以 Push 回覆）。
+
 ## 說明
 
 本書為非官方著作，與 Meta 無隸屬或背書關係。Muse 為 Meta 的產品，書中提及僅供識別與教學用途。
